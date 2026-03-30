@@ -52,7 +52,7 @@ full_dataset = FixedDataset(data_root, transform)
 # Train / Validation Split
 train_size = int(0.8 * len(full_dataset))
 val_size = len(full_dataset) - train_size
-train_dataset, val_dataset = random_split(full_dataset, [train_size, val_size])
+train_dataset, val_dataset = random_split(full_dataset, [train_size, val_size]) #model için kafasına göre dataset'ten alıyor.
 
 train_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True)
 val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False)
